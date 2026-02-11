@@ -16,7 +16,7 @@ Abra o terminal na pasta onde o arquivo foi salvo e execute:
   Bash
   python main.py
 
-Descrição das Funções do Programa: 
+Descrição das Funções do Programa:  
 O código foi modularizado em funções para garantir boas práticas, organização e facilidade de leitura:
 - texto_para_conjunto(entrada): Função utilitária que recebe uma string (ex: "uva, caju"), separa por vírgulas, remove espaços, converte para minúsculas e retorna um objeto do tipo set.
 
