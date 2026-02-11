@@ -1,22 +1,21 @@
 Atividade Prática – Unidade 1 (Conjuntos em Python)
 
-Este projeto consiste em um programa desenvolvido em Python para a disciplina de Lógica e Matemática Discreta. O objetivo é aplicar conceitos fundamentais da Teoria dos Conjuntos através da manipulação de dados.
+Este projeto consiste em um programa desenvolvido em Python para a disciplina de Lógica e Matemática Discreta.
+O objetivo é aplicar conceitos fundamentais da Teoria dos Conjuntos através da manipulação de dados.
 O programa trabalha com um Conjunto Universo (U) pré-definido de nomes de frutas. A partir dele:
 - Solicita ao usuário um Conjunto $A$ (validando se os elementos pertencem a $U$ e se a quantidade está entre 4 e 8).
 - Gera automaticamente um Conjunto $B$ (aleatório, também subconjunto de $U$).
 - Calcula e exibe as operações de conjuntos, cardinalidades e complementos.
 
-Como executar o código
-- Dependências
-O código utiliza apenas bibliotecas padrão do Python, não sendo necessária nenhuma instalação externa.
-
-Python 3.x
-Biblioteca random (nativa)
-Comando de execução
+Como executar o código:
+Dependências
+- O código utiliza apenas bibliotecas padrão do Python, não sendo necessária nenhuma instalação externa.
+- Python 3.x
+- Biblioteca random (nativa)
+-Comando de execução
 Abra o terminal na pasta onde o arquivo foi salvo e execute:
-
-Bash
-python main.py
+  Bash
+  python main.py
 
 Descrição das Funções do Programa
 O código foi modularizado em funções para garantir boas práticas, organização e facilidade de leitura:
