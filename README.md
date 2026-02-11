@@ -29,7 +29,7 @@ O código foi modularizado em funções para garantir boas práticas, organizaç
 - main(): Função principal que orquestra a execução do programa.
 
 
-Relação com a Teoria dos Conjuntos: 
+Relação com a Teoria dos Conjuntos:  
 O programa utiliza a estrutura de dados nativa set do Python, que implementa fielmente as definições matemáticas de conjuntos (elementos não ordenados e sem duplicatas). 
 Veja como os conceitos foram aplicados:
 1. Pertinência e SubconjuntosTodo conjunto criado ($A$ e $B$) é, por definição do código, um subconjunto do Universo ($U$). A validação A - U garante que não existam elementos em $A$ que não pertençam a $U$.
@@ -37,13 +37,13 @@ Veja como os conceitos foram aplicados:
 3. CardinalidadeO conceito de cardinalidade (número de elementos de um conjunto, denotado por $|A|$) é obtido através da função len(). O programa exibe $|A|$, $|B|$ e $|A \cup B|$.
 4. ComplementoComo existe um Conjunto Universo ($U$) bem definido, o programa calcula o complemento de um conjunto $A$ (denotado por $A^c$ ou $\bar{A}$), que são todos os elementos de $U$ que não estão em $A$. (Código: U - A)
 
-Estrutura do Repositório
+Estrutura do Repositório:  
 A entrega deste projeto segue a estrutura de arquivos solicitada, contendo:
 
 - main.py: Código fonte principal contendo toda a lógica do programa, validações e funções.
 
 - README.md: Este arquivo de documentação com as instruções e explicações teóricas.
 
-Autores:
-Tereza Clarice da Silva Rocha
+Autores:  
+Tereza Clarice da Silva Rocha  
 Virgínia Môndego
