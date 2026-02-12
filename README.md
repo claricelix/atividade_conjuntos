@@ -50,3 +50,5 @@ README.md: Este arquivo de documentação com as instruções e explicações te
 Autores:
 Tereza Clarice da Silva Rocha
 Virgínia Môndego
+
+Entrega realizada em 11/02/2026.
